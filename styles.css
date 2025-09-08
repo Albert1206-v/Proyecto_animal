@@ -12,3 +12,8 @@ img {
 h1 {
     color: darkorange;
 }
+
+.dark {
+    background-color: #222;
+    color: #fff;
+}
